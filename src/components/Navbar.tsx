@@ -37,15 +37,7 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noreferrer"
-            className="focus-ring hidden items-center gap-1.5 rounded-md border border-base-600 px-3 py-1.5 text-[13px] font-medium text-base-200 transition-colors hover:border-base-500 hover:text-base-100 sm:flex"
-          >
-            <Code2 size={14} />
-            GitHub
-          </a>
+          
           <Link
             to="/visualizer"
             className="focus-ring rounded-md bg-accent px-3.5 py-1.5 text-[13px] font-semibold text-white shadow-glow transition-transform hover:-translate-y-0.5"
