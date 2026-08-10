@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router-dom'
-import { Braces, Code2 } from 'lucide-react'
+import { Braces } from 'lucide-react'
 
 const navLinks = [
   { to: '/visualizer', label: 'Algorithms' },
